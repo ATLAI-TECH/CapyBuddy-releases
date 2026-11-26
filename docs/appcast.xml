@@ -3,6 +3,15 @@
     <channel>
         <title>CapyBuddy</title>
         <item>
+            <title>1.7.0</title>
+            <pubDate>Thu, 26 Nov 2026 11:15:50 +0000</pubDate>
+            <link>https://github.com/ATLAI-TECH/CapyBuddy-releases/releases</link>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ATLAI-TECH/CapyBuddy-releases/releases/download/v1.7.0/CapyBuddy-1.7.0.dmg" length="28818632" type="application/octet-stream" sparkle:edSignature="qmTJEYgXtHleFoFf1kWeImXvwBZPMeBug8GijBAIB+HAKQYWf2WghASffcFk+NqwOMM02sXyQ4qTKkT1f9YMDQ=="/>
+        </item>
+        <item>
             <title>1.6.0</title>
             <pubDate>Mon, 16 Nov 2026 19:09:48 +0000</pubDate>
             <link>https://github.com/ATLAI-TECH/CapyBuddy-releases/releases</link>
@@ -19,15 +28,6 @@
             <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/ATLAI-TECH/CapyBuddy-releases/releases/download/v1.5.2/CapyBuddy-1.5.2.dmg" length="11216653" type="application/octet-stream" sparkle:edSignature="Su+tsTtUdR7vsl/gAYFqeHb2CWPd+M336RcOjs4C2dC2tfCs+8OtL2s/HtP6X5em6C0qbsUeTtRvnBTnZ6o3Aw=="/>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Mon, 07 Sep 2026 13:57:29 +0100</pubDate>
-            <link>https://github.com/ATLAI-TECH/CapyBuddy-releases/releases</link>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ATLAI-TECH/CapyBuddy-releases/releases/download/v1.5.1/CapyBuddy-1.5.1.dmg" length="11057126" type="application/octet-stream" sparkle:edSignature="SS/Z+GCkb3RifUacekQvmAtLMFdC1w6SCv95zyqx19Cq4BkDanIpybELsy1PAot/MzQlmZmwnOaKMAvaxRRGAw=="/>
         </item>
     </channel>
 </rss>
