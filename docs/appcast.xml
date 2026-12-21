@@ -3,6 +3,15 @@
     <channel>
         <title>CapyBuddy</title>
         <item>
+            <title>1.9.1</title>
+            <pubDate>Mon, 21 Dec 2026 14:44:30 +0000</pubDate>
+            <link>https://github.com/ATLAI-TECH/CapyBuddy-releases/releases</link>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ATLAI-TECH/CapyBuddy-releases/releases/download/v1.9.1/CapyBuddy-1.9.1.dmg" length="29561542" type="application/octet-stream" sparkle:edSignature="gs1p8OfZPTNW06i0uPTxhiVHnGn8eIBQgb8dUcrXBefmzw1ay68chY0jzFveWg55Ye0KHuyKTTlUhX527vNfDQ=="/>
+        </item>
+        <item>
             <title>1.9.0</title>
             <pubDate>Wed, 16 Dec 2026 14:54:18 +0000</pubDate>
             <link>https://github.com/ATLAI-TECH/CapyBuddy-releases/releases</link>
@@ -19,15 +28,6 @@
             <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/ATLAI-TECH/CapyBuddy-releases/releases/download/v1.8.0/CapyBuddy-1.8.0.dmg" length="28840566" type="application/octet-stream" sparkle:edSignature="edt8VYG9jER8D70qXnRRSultLV7yXF7fu8Nwe4ydVjvfLCOevC9dmEo/xcAODXBKpq/cZZpdvdSkku0SneDoBw=="/>
-        </item>
-        <item>
-            <title>1.7.0</title>
-            <pubDate>Thu, 26 Nov 2026 11:15:50 +0000</pubDate>
-            <link>https://github.com/ATLAI-TECH/CapyBuddy-releases/releases</link>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ATLAI-TECH/CapyBuddy-releases/releases/download/v1.7.0/CapyBuddy-1.7.0.dmg" length="28818632" type="application/octet-stream" sparkle:edSignature="qmTJEYgXtHleFoFf1kWeImXvwBZPMeBug8GijBAIB+HAKQYWf2WghASffcFk+NqwOMM02sXyQ4qTKkT1f9YMDQ=="/>
         </item>
     </channel>
 </rss>
