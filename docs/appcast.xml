@@ -3,6 +3,15 @@
     <channel>
         <title>CapyBuddy</title>
         <item>
+            <title>1.11.0</title>
+            <pubDate>Wed, 30 Dec 2026 10:21:17 +0000</pubDate>
+            <link>https://github.com/ATLAI-TECH/CapyBuddy-releases/releases</link>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ATLAI-TECH/CapyBuddy-releases/releases/download/v1.11.0/CapyBuddy-1.11.0.dmg" length="29978694" type="application/octet-stream" sparkle:edSignature="dyB1o4mekH0qxumzv8+Ucd4hi9d8jd2kxAkIhvFxq58SvoTWneFd1OZ98Tq13uO9LAdqONDIIgioCTaYLpMdDw=="/>
+        </item>
+        <item>
             <title>1.10.0</title>
             <pubDate>Tue, 29 Dec 2026 11:37:21 +0000</pubDate>
             <link>https://github.com/ATLAI-TECH/CapyBuddy-releases/releases</link>
@@ -19,15 +28,6 @@
             <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/ATLAI-TECH/CapyBuddy-releases/releases/download/v1.9.1/CapyBuddy-1.9.1.dmg" length="29561542" type="application/octet-stream" sparkle:edSignature="gs1p8OfZPTNW06i0uPTxhiVHnGn8eIBQgb8dUcrXBefmzw1ay68chY0jzFveWg55Ye0KHuyKTTlUhX527vNfDQ=="/>
-        </item>
-        <item>
-            <title>1.9.0</title>
-            <pubDate>Wed, 16 Dec 2026 14:54:18 +0000</pubDate>
-            <link>https://github.com/ATLAI-TECH/CapyBuddy-releases/releases</link>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ATLAI-TECH/CapyBuddy-releases/releases/download/v1.9.0/CapyBuddy-1.9.0.dmg" length="29515482" type="application/octet-stream" sparkle:edSignature="giC6SWpvykwqfuB2IsHnvyznBHZ2T3G+LU69HIXzZ71c7PO5ttRs82sjjCnYsSmzDSnBdOALujHQ0xU2GZgqDw=="/>
         </item>
     </channel>
 </rss>
